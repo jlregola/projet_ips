@@ -29,10 +29,9 @@ uv run python main.py
 
 ## Résultats
 ```
-| Niveau   | Établissements | IPS moyen | IPS médian | IPS min | IPS max |
-|-----------|---------------|-----------|------------|---------|---------|
-| collèges | 173 | 110.8 | 110.5 | 69.1 | 154.1 |
-| lycées   | 115 | 112.1 | 114.7 | 69.6 | 153.3 |
+Établissements	IPS moyen	IPS médian	IPS min	IPS max
+    collèges	173	110.8	  110.5	      69.1	  154.1
+    lycées	    115	112.1	  114.7	      69.6	  153.3
 ```
 
 
