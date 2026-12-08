@@ -21,13 +21,18 @@ uv pip install -r requirements.txt
 ```
 uv run python main.py
 ```
+```
+     niveau  etablissements  ips_moyen  ips_median  ips_min  ips_max
+0  collèges             173      110.8       110.5     69.1    154.1
+1    lycées             115      112.1       114.7     69.6    153.3
+```
 
 ## Résultats
 ```
-| Niveau   | Établissements | IPS moyen | IPS min | IPS max |
-|-----------|---------------|-----------|---------|---------|
-| collèges | 173 | 110.8 | 69.1 | 154.1 |
-| lycées   | 115 | 112.1 | 69.6 | 153.3 |
+| Niveau   | Établissements | IPS moyen | IPS médian | IPS min | IPS max |
+|-----------|---------------|-----------|------------|---------|---------|
+| collèges | 173 | 110.8 | 110.5 | 69.1 | 154.1 |
+| lycées   | 115 | 112.1 | 114.7 | 69.6 | 153.3 |
 ```
 
 
